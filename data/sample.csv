@@ -1,0 +1,13 @@
+inn;name;email
+1234567890;Иван;ivan@example.com
+123456789012;Анна;anna@example.com
+123;Короткий;short@example.com
+2222222222;Плохой;bad
+3333333333;Пустой;
+4444444444; Пробел;space@example.com
+5555555555;После ошибки;after@example.com
+# Вариант 21: три дубликата и две новые корректные строки
+1234567890;Дубль 1;dup@example.com
+123456789012;Дубль 2;dup2@example.com
+2222222222;Исправленная;fixed@example.com
+2222222222;Дубль 3;dup3@example.com

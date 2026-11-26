@@ -1,0 +1,34 @@
+PASS unit/1 parser valid
+PASS unit/2 parser field count
+PASS unit/3 parser blank
+PASS unit/4 validator 10 digits
+PASS unit/5 validator 12 digits
+PASS unit/6 validator 11 digits
+PASS unit/7 validator letters
+PASS unit/8 validator email
+PASS unit/9 validator missing at
+PASS unit/10 validator empty left
+PASS unit/11 import three records
+PASS unit/12 import continues after errors
+PASS unit/13 missing file IOException
+PASS unit/14 header skipped
+PASS unit/15 duplicate variant behavior
+PASS unit/16 blank lines ignored
+PASS unit/17 result counts
+PASS unit/18 error contains physical line
+PASS unit/19 variant A duplicate separate
+PASS unit/20 variant A repeated duplicates
+PASS unit/21 variant B list
+PASS unit/22 variant B empty
+PASS unit/23 empty trailing email
+PASS unit/24 spaces forbidden
+PASS unit/25 multiple at and empty right
+PASS unit/26 copy result lists
+PASS unit/27 invalid duplicate is validation error
+PASS unit/28 imports independent
+PASS data/accepted
+PASS data/rejected
+PASS data/duplicates
+PASS data/lines
+IMPORT accepted=4 rejected=4 skipped=3
+TOTAL PASS=32 FAIL=0
